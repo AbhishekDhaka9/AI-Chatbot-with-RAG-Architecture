@@ -1,0 +1,10 @@
+# Core dependencies for the AI Chatbot with RAG Architecture
+crewai
+crewai_tools
+langchain-huggingface
+python-dotenv
+
+# Supported Python versions:
+# Python 3.10, 3.11, 3.12, 3.13
+# Note: The Python interpreter version is not installed via this file.
+# Use a virtual environment with a compatible Python version before installing.
