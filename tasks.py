@@ -3,7 +3,7 @@ from tools import yt_tool
 from agents import blog_researcher_agent, blog_writer_agent
 
 # Research Task
-research_task = Task(
+researcher_task = Task(
     description='Identify the video {topic}. Get detailed information about the video from the channel',
     agent=blog_researcher_agent,
     expected_output='A comprehensive 3 paragraphs long report based on the {topic} of video',

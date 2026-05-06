@@ -2,9 +2,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 import os
-os.environ["OPENAI_API_KEY"] = os.getenv("OPENROUTER_API_KEY")
+api_key = os.getenv("OPENROUTER_API_KEY")
+if api_key is None:
+    raise ValueError("OPENROUTER_API_KEY not set in environment variables")
+os.environ["OPENAI_API_KEY"] = api_key
+os.environ["OPENAI_API_BASE"] = "https://openrouter.ai/api/v1"
 os.environ["OPENAI_BASE_URL"] = "https://openrouter.ai/api/v1"
-os.environ["OPENAI_MODEL_NAME"] = "meta-llama/llama-3.2-3b-instruct:free"
+os.environ["OPENAI_MODEL_NAME"] = "openrouter/baidu/cobuddy:free"
 
 from crewai import Agent
 from tools import yt_tool
